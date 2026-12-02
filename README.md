@@ -45,6 +45,8 @@ app/src/main/java/com/example/emptyactivity/
 
 We worked with GitHub issues and pull requests (the templates are in `.github/`).
 
+My part: the gameplay and game screen, the shop, coins and bird library, and part of the leaderboard.
+
 - Gregory Guzman ([@gregguu](https://github.com/gregguu))
 - Vladyslav Ponomarchuk ([@ponomarchuk-vladyslav](https://github.com/ponomarchuk-vladyslav))
 - Tristan Raymond ([@Tristoon1](https://github.com/Tristoon1))
