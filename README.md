@@ -17,6 +17,28 @@ The assignment was to build a full Android app with modern UI patterns, so we pi
 - **Settings**: music and sound effects on or off
 - **About and contact screens**
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/login.png" width="200" alt="Login screen"><br>Login</td>
+    <td align="center"><img src="screenshots/register.png" width="200" alt="Register screen"><br>Register</td>
+    <td align="center"><img src="screenshots/main-menu.png" width="200" alt="Main menu screen"><br>Main menu</td>
+    <td align="center"><img src="screenshots/game.png" width="200" alt="Game screen"><br>Game</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/game-over.png" width="200" alt="Game over screen"><br>Game over</td>
+    <td align="center"><img src="screenshots/leaderboard.png" width="200" alt="Leaderboard screen"><br>Leaderboard</td>
+    <td align="center"><img src="screenshots/shop.png" width="200" alt="Shop (bird rolls) screen"><br>Shop (bird rolls)</td>
+    <td align="center"><img src="screenshots/library.png" width="200" alt="Bird library screen"><br>Bird library</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/settings.png" width="200" alt="Settings screen"><br>Settings</td>
+    <td align="center"><img src="screenshots/about.png" width="200" alt="About us screen"><br>About us</td>
+    <td align="center"><img src="screenshots/contact.png" width="200" alt="Contact us screen"><br>Contact us</td>
+  </tr>
+</table>
+
 ## Tech
 
 - Kotlin, Jetpack Compose, Material 3
