@@ -21,8 +21,8 @@ The assignment was to build a full Android app with modern UI patterns, so we pi
 
 - Kotlin, Jetpack Compose, Material 3
 - Navigation Compose for moving between screens
-- ViewModels with factories, plus Hilt
-- Firebase Authentication, Realtime Database and Firestore
+- ViewModels with factories
+- Firebase Authentication and Realtime Database
 
 ```
 app/src/main/java/com/example/emptyactivity/
